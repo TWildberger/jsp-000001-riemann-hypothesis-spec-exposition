@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RiemannHypothesisSpecExposition.t1_mathlib_riemannHypothesis_guard_audit",
+    "RiemannHypothesisSpecExposition.t2_half_plane_nonvanishing_and_critical_strip_localization",
+    "RiemannHypothesisSpecExposition.t3_functional_equation_and_conjugation_zero_symmetries",
+    "RiemannHypothesisSpecExposition.t4_quasi_riemann_zero_free_half_plane_lattice",
+    "RiemannHypothesisSpecExposition.t5_prime_error_exponent_transfer_and_sqrt_barrier",
+    "RiemannHypothesisSpecExposition.t6_compact_zero_finiteness_and_dirichlet_euler_anchor"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
